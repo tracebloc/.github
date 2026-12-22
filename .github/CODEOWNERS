@@ -14,3 +14,8 @@
 # Templates that appear in every repository's "new issue" / "new PR" chooser.
 /.github/ISSUE_TEMPLATE/    @LukasWodka
 /.github/pull_request_template.md   @LukasWodka
+
+# org-standards:workflows-owner:begin
+# Managed by the private source repo standards-sync; do not edit by hand.
+/.github/workflows/ @tracebloc-review
+# org-standards:workflows-owner:end
